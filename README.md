@@ -133,6 +133,6 @@
 | Метрики по RED / Golden Signals / USE | [Метрики](docs/07-reliability.md#метрики-по-red-и-four-golden-signals) | RED и насыщение по стыкам, USE по ресурсам клиента, отдельные метрики корректности |
 | Сбор метрик, кардинальность, OpenTelemetry | [Как собираем](docs/07-reliability.md#как-собираем), [ADR-0010](docs/adr/0010-observability-slo-alerting.md) | push через OTel Web SDK и Collector, `traceparent` до бэкенда, tail sampling, правило про метки |
 | SLI и SLO | [SLI и SLO](docs/07-reliability.md#sli-и-slo) | 5 SLI с целями на 28 дней, бюджет ошибок и что делаем, когда он кончился |
-| 2–3 actionable-алерта | [Алерты](docs/07-reliability.md#алерты) | 3 алерта по симптомам с условием, адресатом и runbook'ом; список того, на что алерт не ставим |
+| 2–3 actionable-алерта | [Алерты](docs/07-reliability.md#алерты) | 3 алерта по симптомам с условием, адресатом и runbook'ом, плюс алерт на отсутствие данных и внешнюю проверку бэкенда; список того, на что алерт не ставим |
 | MTBF / MTTR и инциденты | [MTBF и MTTR](docs/07-reliability.md#mtbf-и-mttr), [Инциденты](docs/07-reliability.md#когда-что-то-сломалось) | тактики сокращают MTTR; процесс инцидента и шаблон blameless-разбора |
 | Как проверить | [QAS-4](docs/07-reliability.md#qas-4--отказ-ai-бэкенда) | бэкенд 3 минуты отвечает `503`: алерт за 5 минут, без потерь, дублей и всплеска |
